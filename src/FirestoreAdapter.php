@@ -33,7 +33,7 @@ class FirestoreAdapter implements DataDocumentStore
         ));
     }
 
-    public function read(string $documentId): array
+    public function read(string $documentId): ?array
     {
         return $this->firestore->document($documentId)->snapshot()->data();
     }
